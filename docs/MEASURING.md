@@ -20,6 +20,11 @@ were set by hand, and it may have been modified. So we work in two steps:
 This page covers step 2: how to measure a pedal well enough that the numbers
 can correct a model. `parametric_nam/measure.py` does the work.
 
+**Not for reverbs or delays.** The readings assume the pedal's output stops
+when its input stops. A reverb or delay tail spills into the next section of
+the test signal and fakes distortion, level changes and peaks. Use this kit for
+the dry path of such a pedal only, and measure decay with impulse takes.
+
 ## What you need
 
 The same reamp loop as an amp capture: an audio interface, a reamp box from
