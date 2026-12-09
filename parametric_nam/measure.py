@@ -10,6 +10,7 @@ Two steps:
 Every reading is the take divided by the bypass take, so the loop's own
 latency, level and colour (interface, reamp box, cables) cancel out. What is
 left is the pedal. See docs/MEASURING.md for the method.
+Not for reverbs or delays: their tails spill into the next section.
 
 The test signal, in order (times are in the JSON map written next to it):
   silence      noise floor and hum
