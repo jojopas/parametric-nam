@@ -1,6 +1,6 @@
 # format + converter (convert_panama.py also needs torch, from your PANAMA env)
 numpy>=1.24
-# capture tools
+# capture tools (and parametric_nam/measure.py)
 sounddevice>=0.4
 soundfile>=0.12
 scipy>=1.10
