@@ -13,3 +13,6 @@ Tools for capturing an amp as one NAM model that plays every knob setting.
   `cpp/ParametricWaveNet.*` reads it. A format change updates all three and
   `tests/`.
 - Tests: `python -m pytest tests`.
+- Measuring effect pedals (circuit models corrected by measurement):
+  `parametric_nam/measure.py`, explained in `docs/MEASURING.md`. Generic only:
+  no pedal names, no fitted part values, no model internals.

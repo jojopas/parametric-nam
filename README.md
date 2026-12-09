@@ -52,6 +52,15 @@ can also play settings that were never recorded. The format stores that model
 so that NAM-based players can load it. [SPEC.md](SPEC.md) has the details and
 the weight fold that makes PANAMA's layers match NAM's.
 
+## Measuring effect pedals
+
+Not every effect should be a neural capture. Wahs, filters, modulation and
+EQs are often better as circuit models, corrected against the real pedal.
+[docs/MEASURING.md](docs/MEASURING.md) explains the method, and
+`python -m parametric_nam.measure` makes the test signal and reads the takes
+(response, peak and Q, gain and distortion against level, polarity), every
+reading taken against the loop's own bypass.
+
 ## Quick start
 
 New to this? [docs/GUIDE.md](docs/GUIDE.md) walks through a whole capture step
